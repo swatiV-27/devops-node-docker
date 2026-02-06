@@ -1,0 +1,17 @@
+{
+  "name": "devops-node-docker",
+  "version": "1.0.0",
+  "description": "Dockerized Node.js app showing DevOps info",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "os-utils": "^0.0.14"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
